@@ -1,31 +1,34 @@
 ---
-name: 提交成果链接
-about: 黑客松团队提交 GitHub Fork 仓库与魔搭 Demo 链接，主办方汇总进项目成果目录
-title: "[成果提交] 团队名-方案名"
-labels: hackathon-result
+name: 登记独立仓库 / 衍生项目
+about: 将外部独立维护的方案仓库或比赛衍生项目登记到社区总览表
+title: "[项目登记] 团队名-方案名"
+labels: project-registry
 ---
 
-### 团队名称
+### 团队 / 个人名称
 
 
 ### 方案名称
 
 
-### GitHub Fork 仓库链接
-
-（须为 Public，能看到与本项目仓库的 Fork 关联）
+### 独立仓库链接（须为 Public）
 
 ```
 https://github.com/你的账号/仓库名
 ```
 
-### 魔搭（ModelScope）Demo 链接
+### 在线演示链接（可选）
 
-（组织选择「Khub罕见病开源社区」）
 
-```
-https://modelscope.cn/studios/...
-```
+### 适用协议
+
+<!-- 例：CC BY-NC 4.0 / MIT / GPL-3.0 / Apache-2.0 / CERN-OHL -->
+
+
+### 与主线关系
+
+- [ ] 基于机械手套主线的并行探索
+- [ ] 借鉴病友需求但属不同技术路线（如主动机电康复路线）
 
 ### 一句话简介
 
@@ -38,4 +41,4 @@ https://modelscope.cn/studios/...
 
 ---
 
-> 主办方核对链接有效后，会将本条目录入本仓库 `solutions/links.json`，README「方案总览」表将自动展示。路演前请确保两个链接均可公开访问。
+> 维护者核对链接与协议信息后，将录入 `solutions/links.json`，首页「共建方案总览」表将通过工作流自动更新。

@@ -1,13 +1,15 @@
+# MIT License — OpenRDHub community infrastructure
 name: Update solutions index
 
 on:
   push:
     branches: [main]
-    paths: ['solutions/**', 'README.md']
+    paths: ['solutions/**']
   workflow_dispatch:
 
 permissions:
   contents: write
+  pull-requests: write
 
 jobs:
   update-index:
@@ -18,8 +20,13 @@ jobs:
       - name: Regenerate solutions index in README
         run: python3 scripts/update_solutions_index.py
 
-      - name: Commit if changed
-        run: |
-          git config user.name "openrd-bot"
-          git config user.email "noreply@github.com"
-          git diff --quiet README.md && echo "index up to date" || (git add README.md && git commit -m "chore: update solutions index [skip ci]" && git push)
+      # 兼容开启 main 分支保护的仓库：通过自动 PR 更新 README，避免直接 push 被拦截。
+      # 如已在 GitHub Ruleset 中为机器人配置 bypass，也可按需改为直接提交。
+      - name: Create or update PR if README index changed
+        uses: peter-evans/create-pull-request@v7
+        with:
+          commit-message: "chore: update solutions index [skip ci]"
+          title: "chore: auto-update README solutions index"
+          body: "由 `update-solutions-index` 工作流根据 `solutions/` 自动生成，请核对后合并。"
+          branch: bot/update-solutions-index
+          delete-branch: true
