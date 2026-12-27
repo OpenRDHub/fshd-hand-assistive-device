@@ -1,44 +1,38 @@
 ---
-name: 登记独立仓库 / 衍生项目
-about: 将外部独立维护的方案仓库或比赛衍生项目登记到社区总览表
-title: "[项目登记] 团队名-方案名"
+name: Register External Repo / 登记独立仓库与衍生项目
+about: Register an externally maintained solution or derivative project in the README overview table
+title: "[Registry] team-solution"
 labels: project-registry
 ---
 
-### 团队 / 个人名称
+### Team / 团队或个人名称
 
 
-### 方案名称
+### Solution / 方案名称
 
 
-### 独立仓库链接（须为 Public）
-
-```
-https://github.com/你的账号/仓库名
-```
-
-### 在线演示链接（可选）
+### Public Repository URL / 独立仓库链接
 
 
-### 适用协议
-
-<!-- 例：CC BY-NC 4.0 / MIT / GPL-3.0 / Apache-2.0 / CERN-OHL -->
+### Demo URL (optional) / 在线演示链接（可选）
 
 
-### 与主线关系
-
-- [ ] 基于机械手套主线的并行探索
-- [ ] 借鉴病友需求但属不同技术路线（如主动机电康复路线）
-
-### 一句话简介
+### License / 适用协议
+<!-- e.g. CC BY-NC 4.0 / MIT / Apache-2.0 / GPL-3.0 / CERN-OHL -->
 
 
-### 当前状态
+### Relationship to Mainline / 与主线关系
+- [ ] Parallel mechanical glove exploration / 机械手套主线并行探索
+- [ ] Inspired by needs, separate technical route (e.g. active motorized) / 借鉴病友需求但属独立技术路线
 
-- [ ] 原型开发中
-- [ ] 测试中
-- [ ] 可用
+### One-line Summary / 一句话简介
+
+
+### Status / 当前状态
+- [ ] 原型开发中 / Prototyping
+- [ ] 测试中 / Testing
+- [ ] 可用 / Usable
 
 ---
 
-> 维护者核对链接与协议信息后，将录入 `solutions/links.json`，首页「共建方案总览」表将通过工作流自动更新。
+> After review, maintainers will add this entry to `solutions/links.json` and the README overview table will update automatically. / 核对通过后将录入 `solutions/links.json`，首页总览表自动更新。

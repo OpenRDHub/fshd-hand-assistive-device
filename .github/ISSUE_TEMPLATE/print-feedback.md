@@ -1,25 +1,25 @@
 ---
-name: 打印与试戴反馈
-about: 提交复现打印参数、失败记录或真实佩戴体验（失败记录同样宝贵）
-title: "[反馈] "
+name: Print & Wear Feedback / 打印与试戴反馈
+about: Share print parameters, failed prints, or real-world wearing feedback (failures are valuable too)
+title: "[Feedback] "
 labels: feedback
 ---
 
-## 对应版本 / 方案
-<!-- 例：models/ v3.0 或 solutions/xxx -->
+## Version / 对应版本或方案
+<!-- e.g. v3.0 models/ or solutions/xxx -->
 
-## 打印参数
-- 机型 / 喷嘴：
-- 材料（如 PETG / TPU 95A）：
-- 层高 / 墙数 / 填充：
-- 耗时：
+## Print Settings / 打印参数
+- Printer / Nozzle（机型 / 喷嘴）:
+- Filament（材料，如 PETG / TPU 95A）:
+- Layer / Walls / Infill（层高 / 墙数 / 填充）:
+- Print time & weight（耗时与耗材重）:
 
-## 结果与问题（可附脱敏照片）
-- 是否成功打印 / 组装：
-- 佩戴时长与舒适度 / 压痕位置：
-- 是否需要他人协助穿脱：
-- 抓握 / 拿杯 / 打字等场景反馈：
+## Results & Notes / 结果与反馈（可附脱敏照片）
+- Print / assembly success（是否成功打印/组装）:
+- Wear duration & comfort / pressure marks（佩戴时长、舒适度、压痕位置）:
+- One-handed donning/doffing（能否独立穿脱）:
+- Everyday tasks（拿杯 / 拿筷 / 打字等体验）:
 
-## 隐私与安全确认
-- [ ] 已去除人脸、姓名、联系方式、电脑桌面隐私信息
-- [ ] 已知悉本设备非医疗器械，出现疼痛/麻木/勒痕应立即停用
+## Privacy & Safety / 隐私与安全确认
+- [ ] No faces, real names, contacts, medical records, or desktop/screen details / 已去除隐私信息
+- [ ] Understood: not a medical device; stop immediately if pain/numbness/marks occur / 已知悉安全边界

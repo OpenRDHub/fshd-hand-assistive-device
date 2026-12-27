@@ -1,18 +1,18 @@
 ---
-name: 署名更正 / 贡献补充
-about: 反馈 CONTRIBUTORS.md、NOTICE.md 或 README 中的遗漏、归属偏差或角色变动
-title: "[署名] "
+name: Attribution & Credit / 署名更正与贡献补充
+about: Request credit updates, corrections, or privacy/nickname changes in CONTRIBUTORS.md, NOTICE.md, or README
+title: "[Attribution] "
 labels: attribution
 ---
 
-## 涉及位置
-<!-- 例：CONTRIBUTORS.md 第二节 / NOTICE.md -->
+## Location / 涉及位置
+<!-- e.g. CONTRIBUTORS.md §2 / NOTICE.md -->
 
-## 对应版本或文件
-<!-- 例：v3.0 / models/stl/finger.stl -->
+## Version or Files / 对应版本或文件
+<!-- e.g. v3.0 / models/stl/finger.stl -->
 
-## 事实依据或链接
-<!-- 可附提交链接、公告或说明（请勿上传含隐私或未授权内部文件） -->
+## Evidence or Link / 事实依据或链接
+<!-- Links to commits, announcements, or notes. Do NOT upload private or unconfirmed internal files. -->
 
-## 建议署名文本与贡献范围
-<!-- 写明个人 / 机构名称及具体贡献边界 -->
+## Suggested Credit & Scope / 建议署名文本与贡献范围
+<!-- Name/organization and exact contribution scope. Note if you prefer a nickname/team-only credit for privacy. -->
