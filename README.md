@@ -4,7 +4,7 @@
 
 `当前公开基线：v3.0` · `协议：CC BY-NC 4.0` · `IP 托管：天工开物开源基金会` · `定位：日常辅具（非医疗器械）`
 
-**[下载模型去打印](models/README.md)** · **[参与方案共建](solutions/README.md)** · **[查看统一署名](CONTRIBUTORS.md)** · **[反馈问题 / 署名补充](issues/new/choose)** · **[English](#english-summary)**
+**[下载模型去打印](models/README.md)** · **[参与方案共建](solutions/README.md)** · **[查看统一署名](CONTRIBUTORS.md)** · **[反馈问题 / 署名补充](issues/new/choose)** · **[English](README.en.md)**
 
 > [!WARNING]
 > **安全边界与免责声明**：本设备**不是医疗器械**，不能让萎缩的肌肉恢复功能，也不替代医生、康复师或专业治疗建议。皮肤破损、明显疼痛麻木、严重痉挛、近期手部手术或医嘱不建议佩戴外部辅具者，请勿自行尝试；首次佩戴建议有人协助，出现疼痛、麻木或勒痕请立即停用。详见 [`docs/usage-and-safety.md`](docs/usage-and-safety.md)。
@@ -77,13 +77,3 @@
 - **社区组织与资料库**：[OpenRDHub](https://github.com/OpenRDHub) · [community](https://github.com/OpenRDHub/community) · [天工开物开源基金会](https://chancefoundation.org.cn)
 - **早期原型历史归档**：[`Amasun93/open-hand-aid`](https://github.com/Amasun93/open-hand-aid)（早期创客原型与历史记录归档，非社区官方持续迭代主仓）
 - **独立衍生项目**：交大与清华附中学生团队主动机电康复路线（借鉴病友需求，独立技术路线，不占用本仓主线版本号；*独立仓库链接待核*）
-
----
-
-## English Summary
-
-**OpenHandAid** is an open 3D-printed hand-extension assistive device initiated by **Khub Rare Disease Open Source Community (`OpenRDHub`)** for people living with FSHD, CMT, MG, ALS, and related hand-muscle weakness.
-
-- **Not a medical device**: designed to lower the effort of everyday lightweight tasks, not to replace medical or rehabilitation advice.
-- **License & IP stewardship**: main hardware models and documentation are under **CC BY-NC 4.0** (non-commercial, attribution required; commercial use requires separate written authorization). Automation scripts are **MIT**. Sub-solutions may specify their own licenses. Public v3.0 assets are held in stewardship by the Tiangong Kaiwu Open Source Foundation.
-- **Primary language**: documentation is maintained in Chinese as the single source of truth. Please see [`models/`](models/README.md), [`CONTRIBUTORS.md`](CONTRIBUTORS.md), [`NOTICE.md`](NOTICE.md), and [`CONTRIBUTING.md`](CONTRIBUTING.md).

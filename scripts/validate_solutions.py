@@ -105,7 +105,7 @@ def main():
                     errors.append(f"solutions/{name}/README.md frontmatter 缺少必填字段：{key}")
 
     # 5. 必有治理文件检查
-    for must in ("LICENSE", "NOTICE.md", "CONTRIBUTORS.md", "VERSIONS.md", "CONTRIBUTING.md", "docs/ip-and-attribution-guide.md"):
+    for must in ("LICENSE", "NOTICE.md", "CONTRIBUTORS.md", "VERSIONS.md", "CONTRIBUTING.md", "README.en.md", "docs/ip-and-attribution-guide.md"):
         if not os.path.isfile(os.path.join(ROOT, must)):
             errors.append(f"缺少必有治理文件：{must}")
 

@@ -45,7 +45,33 @@ demo: https://...         # 可选：在线演示链接
 
 ---
 
-## 四、搬运历史文件、署名与对外传播
+## 四、语言与 i18n 规范（Engineering English + Chinese Single Source of Truth）
+
+为了保持 GitHub 工程体验整洁、同时避免双语翻译漂移导致的法律/医学/署名歧义，本仓库采用 **「工程层英文 + 文档层中文主源」**：
+
+| 场景 | 语言规范 | 示例 |
+|---|---|---|
+| **分支名** | 全英文小写连字符 | `feat/silicone-pad`、`docs/update-bom`、`fix/link-check` |
+| **Commit 标题 & PR 标题** | **英文 Conventional Commits** | `feat: add wide finger-ring concept`、`docs: clarify v3.0 weight` |
+| **文件 / 目录 / YAML & JSON 字段** | 全英文小写连字符（历史切片名除外） | `solutions/2026-12-team-ring/README.md` |
+| **PR 正文 / Issue 讨论** | 中文或英文均可 | 给中文共建者看清楚细节 |
+| **文档正文（主源）** | **中文为唯一真源（Single Source of Truth）** | 如中英文有差异，以中文为准 |
+| **英文门面** | 仅维护精简 [`README.en.md`](README.en.md) | 暂不做全仓逐文件翻译，防版本漂移 |
+
+**固定术语对照**（避免跨文档乱译）：
+
+| 中文 | English |
+|---|---|
+| 辅具（日常辅助器具） | assistive device |
+| 非医疗器械 | not a medical device |
+| 人体测量学 | anthropometry |
+| Khub 罕见病开源社区 | Khub Rare Disease Open Source Community |
+| 天工开物开源基金会 | Tiangong Kaiwu Open Source Foundation |
+| 署名-非商业性使用 4.0 | CC BY-NC 4.0 |
+
+---
+
+## 五、搬运历史文件、署名与对外传播
 
 1. **搬运已开源文件须守 TASL 四要素**：保留名称（Title）、原作者（Author）、原链接/提交（Source）、协议与是否修改（License），并在 [`NOTICE.md`](NOTICE.md) 登记。推荐使用 `git commit --author="..."` 保留原作者 Git 署名。
 2. **对外发稿规则**：撰写公众号、采访、BP、比赛材料或 PPT 涉及项目全貌或他人成果时，请统一引用 [`CONTRIBUTORS.md`](CONTRIBUTORS.md)；涉及具体合作方贡献的，**建议至少提前 3 个工作日**送相关方书面确认署名文本。

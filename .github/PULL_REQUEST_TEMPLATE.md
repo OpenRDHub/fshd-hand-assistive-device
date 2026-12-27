@@ -1,17 +1,15 @@
-<!-- 新方案与改动类 PR 请完整填写以下各节；错别字等微修可简写 -->
+<!-- PR title: use English Conventional Commits (e.g. feat: add silicone pad solution / docs: clarify print settings). Body in Chinese or English. -->
 
-## 所属团队与方案
+## Summary / 变更摘要
 
-- 团队 / 个人：
-- 方案目录：`solutions/<YYYY-MM>-<team>-<name>/`（新方案 / 更新已有方案 / 共享文档）
-- 方案状态：构思中 / 设计中 / 原型开发中 / 测试中 / 可用 / 已归档 / 已迁出
-- 适用协议：CC BY-NC 4.0 / MIT / Apache-2.0 / GPL-3.0 / CERN-OHL / 其他（请注明）
+- Team / 团队或个人：
+- Directory / 方案目录：`solutions/<YYYY-MM>-<team>-<name>/`（new / update / shared docs）
+- Status / 状态：构思中 / 设计中 / 原型开发中 / 测试中 / 可用 / 已归档 / 已迁出
+- License / 协议：CC BY-NC 4.0 / MIT / Apache-2.0 / GPL-3.0 / CERN-OHL / Other
 
-## 改动说明
+简要说明修改内容与原因（新方案请概述痛点、路线、进展与复现方式）。
 
-本次修改的内容与原因（新方案首版请概述：解决什么痛点、技术路线、当前进展与复现方式）。
-
-## 四项贡献声明与授权自查（必填）
+## Attribution & Licensing / 四项贡献声明与授权自查（必填）
 
 > 不确定是否需要额外授权或怎么继承前代内容？先看 [`docs/ip-and-attribution-guide.md`](docs/ip-and-attribution-guide.md)。
 
@@ -27,7 +25,7 @@
    - [ ] 如有新增或变更贡献者，已同步更新 `CONTRIBUTORS.md`（或注明建议署名文本）；搬运外部开源文件已登记 `NOTICE.md`
    - [ ] 如为非主线技术路线（如主动机电方案），已确认应单独建仓登记而非混入 `models/`
 
-## 隐私与安全自查（必填）
+## Privacy & Safety / 隐私与安全自查（必填）
 
 - [ ] 未包含患者姓名、手机号、微信号、住址、病历截图或具体个人店铺直链
 - [ ] 照片/视频无露脸与意外桌面隐私，或已获得当事人明确公开授权
