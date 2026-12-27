@@ -1,41 +1,38 @@
 ---
-name: 提交成果链接
-about: 黑客松团队提交 GitHub Fork 仓库与魔搭 Demo 链接，主办方汇总进项目成果目录
-title: "[成果提交] 团队名-方案名"
-labels: hackathon-result
+name: Register External Repo / 登记独立仓库与衍生项目
+about: Register an externally maintained solution or derivative project in the README overview table
+title: "[Registry] team-solution"
+labels: project-registry
 ---
 
-### 团队名称
+### Team / 团队或个人名称
 
 
-### 方案名称
+### Solution / 方案名称
 
 
-### GitHub Fork 仓库链接
-
-（须为 Public，能看到与本项目仓库的 Fork 关联）
-
-```
-https://github.com/你的账号/仓库名
-```
-
-### 魔搭（ModelScope）Demo 链接
-
-（组织选择「Khub罕见病开源社区」）
-
-```
-https://modelscope.cn/studios/...
-```
-
-### 一句话简介
+### Public Repository URL / 独立仓库链接
 
 
-### 当前状态
+### Demo URL (optional) / 在线演示链接（可选）
 
-- [ ] 原型开发中
-- [ ] 测试中
-- [ ] 可用
+
+### License / 适用协议
+<!-- e.g. CC BY-NC 4.0 / MIT / Apache-2.0 / GPL-3.0 / CERN-OHL -->
+
+
+### Relationship to Mainline / 与主线关系
+- [ ] Parallel mechanical glove exploration / 机械手套主线并行探索
+- [ ] Inspired by needs, separate technical route (e.g. active motorized) / 借鉴病友需求但属独立技术路线
+
+### One-line Summary / 一句话简介
+
+
+### Status / 当前状态
+- [ ] 原型开发中 / Prototyping
+- [ ] 测试中 / Testing
+- [ ] 可用 / Usable
 
 ---
 
-> 主办方核对链接有效后，会将本条目录入本仓库 `solutions/links.json`，README「方案总览」表将自动展示。路演前请确保两个链接均可公开访问。
+> After review, maintainers will add this entry to `solutions/links.json` and the README overview table will update automatically. / 核对通过后将录入 `solutions/links.json`，首页总览表自动更新。

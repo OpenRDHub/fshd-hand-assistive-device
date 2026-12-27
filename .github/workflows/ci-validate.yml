@@ -1,0 +1,23 @@
+# MIT License — OpenRDHub community infrastructure
+name: Validate repository
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Validate structure, frontmatter, and safety guardrails
+        run: python3 scripts/validate_solutions.py
+
+      - name: Check solutions index status
+        run: python3 scripts/update_solutions_index.py --check

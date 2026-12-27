@@ -1,67 +1,42 @@
-# 方案提交指南 · Solutions
+# 方案共建指南 · Solutions
 
-> 🏆 **黑客松比赛提交（截止 2026-10-17 周六 12:00）**
-> 请按官方 [《开源代码与 Demo 提交规则及操作方法》](https://lcnh7zi6opm8.feishu.cn/docx/IN8VdvcwMoyin4xGd0WcO65OnMg) 操作：
-> **Fork 本仓库 → 在自己的 Fork 上传代码 / 项目 README / LICENSE（任一 OSI 协议）→ 在魔搭（组织：Khub罕见病开源社区）发布 Demo**。
-> **无需向本仓库提交 PR，无需把代码传回官方仓库。**
-> 提交后请在本仓库开一个 [「提交成果链接」Issue](../../issues/new/choose)，主办方会把你的 Fork 与 Demo 链接汇总进 README 的「方案总览」。
+本目录采用 **「团队地契式共建」**：每个团队在自己的 `solutions/<YYYY-MM>-<team>-<name>/` 子目录内自主维护，通过 `.github/CODEOWNERS` 登记所有权，社区维护者统一守住授权、署名与隐私红线。
 
-> 🌱 **本目录（solutions/）用于赛后社区共建**
-> 比赛结束后，希望把方案沉淀进官方仓库长期维护的团队，欢迎按下面指南提交 PR；多团队、多技术路线并行，各目录由所属团队自行维护，社区统一管理。
-
-## 社区共建提交方式（三选一）
-
-**方式 A · 网页直传（不会 Git 也能用）**
-1. 点本仓库右上角 **Fork**（或已被邀请为组织成员的可跳过）；
-2. `Add file → Create new file`，文件名输入 `solutions/队名-方案名/README.md`；
-3. 写好方案说明 → Commit → **Create pull request**。也可用 `Upload files` 整个文件夹拖拽上传。
-
-**方式 B · 命令行**
-```bash
-git clone https://github.com/OpenRDHub/<本赛题仓库>.git
-cd <本赛题仓库>
-git checkout -b solution-队名
-mkdir -p solutions/队名-方案名
-# 放入 README 与成果文件
-git add . && git commit -m "solution: 队名-方案名 首版"
-git push -u origin solution-队名   # 或推到自己 fork 后发 PR
-```
-
-**方式 C · 方案长大后独立建仓**：超过约 200MB、要发版或要商业化时，联系社区迁独立仓库，本目录保留跳转链接。
+> 💡 **黑客松赛期已过，本目录现为长期社区共建区。** 如你更希望独立维护仓库（例如体量 > 200 MB、或采用主动机电等不同技术路线），请通过 [「登记独立仓库 / 衍生项目」Issue](../issues/new/choose) 登记到 `solutions/links.json`，同样会出现在首页总览表中。
 
 ## 目录规范
 
-```
+```text
 solutions/
-├── links.json            ← 官方成果登记表（主办方维护，README 总览自动读取）
-└── 队名-方案名/           ← 社区共建方案目录
-    ├── README.md         ← 必须，开头带元信息（见下）
-    ├── src/ 或 设计文件/
-    └── docs/
+├── links.json                         ← 独立仓库 / 外部衍生项目登记表
+├── _template/                         ← 新方案模板（自动索引脚本会跳过 _ 开头目录）
+└── <YYYY-MM>-<team>-<name>/           ← 各团队自建目录（经本人确认后由团队自己提 PR）
+    ├── README.md                      ← 必须，开头带下方 YAML frontmatter
+    ├── CHANGELOG.md                   ← 改动记录
+    └── models/ / src/ / docs/
 ```
 
-**共建方案 README 开头请带元信息**（供总览表自动生成，缺省用目录名）：
+## `README.md` 开头必填 YAML frontmatter
 
-```markdown
+```yaml
 ---
-team: 醒伴队
-solution: 语音提醒药盒
-status: 原型开发中      # 构思中 / 设计中 / 原型开发中 / 测试中 / 可用 / 已迁出
-summary: 一句话方案简介
-repo: https://...      # 可选，已迁独立仓库时填写
+team: 你的团队或个人名称
+solution: 方案名称
+status: 原型开发中        # 构思中 / 设计中 / 原型开发中 / 测试中 / 可用 / 已归档 / 已迁出
+license: CC BY-NC 4.0     # 主线模型推荐 CC BY-NC 4.0；独立软件代码可选 MIT / Apache-2.0 / GPL 等
+summary: 一句话说明解决什么问题
+repo: https://...         # 可选：另有独立仓库时填写
+demo: https://...         # 可选：在线演示链接
 ---
 ```
 
-## 规则（与社区共识一致）
+> **协议说明**：`CC BY-NC 4.0` 禁止未经授权的商业用途（不属严格 OSI 开源协议）；如果某子方案是**纯软件代码或独立黑客松作品**，欢迎明确标出其 `MIT` / `Apache-2.0` / `GPL-3.0` 等 OSI 协议，勿与主线协议混淆。
 
-1. **自主权**：各队只在自己目录内提交；本仓库 `CODEOWNERS` 把目录所有权登记给对应团队，他人（含社区接待人）改动需该队批准；
-2. **统一管理**：共建成果通过 PR 进入本仓库主分支；只改自己目录的 PR 由本队批准 + CI 通过即可合并，涉及共享区或红线事项由社区接待人审批；
-3. **隐私红线**：患者姓名、手机号、病历、影像等个人信息一律不得入库；测试照片需处理人脸；**API Key / Token / 未经授权的第三方代码不得上传**；
-4. **医疗边界**：未验证原型不得包装为诊疗工具；
-5. **Fork 提示**：从 fork 发出的 PR 首次不会自动跑检查，需接待人点一下 "Approve and run"。
+## 共建四条红线
 
-## 总览表
+> 详细判定表与「继承声明」模板见 [`../docs/ip-and-attribution-guide.md`](../docs/ip-and-attribution-guide.md)。
 
-赛题 README 中的「方案总览」表格由 GitHub Actions 自动维护，数据来源两个：
-- `solutions/*/README.md` 的 frontmatter（共建方案）
-- `solutions/links.json`（比赛成果登记，来自「提交成果链接」Issue，主办方录入）
+1. **自主权与边界**：各队只改自己目录；涉及 `models/`、`CONTRIBUTORS.md`、`LICENSE` 等共享区须经双审。
+2. **先确认再公开**：未经全体贡献者书面同意的内部交付件、企业通用算法/工具不得入库。
+3. **隐私红线**：患者姓名、手机号、微信号、病历、未授权肖像及具体电商店铺直链不得入库。
+4. **医疗边界**：未验证原型不得包装为诊疗工具。
