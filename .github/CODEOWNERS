@@ -1,20 +1,20 @@
-# CODEOWNERS — 目录所有权登记（「团队地契」+ 共享区双审）
+# CODEOWNERS — 目录所有权登记（「团队地契」+ 共享区审核）
 #
-# 上线合并前，请将下面的占位账号替换为真实 GitHub 用户名或 Team slug
-# （例如 @OpenRDHub/maintainers）。
+# 目前暂由 @mattheliu 先行兜底审批；后续第二位维护者/治理顾问加入仓库
+# Write 权限后，直接在下方核心区行末追加 @第二个账号 即可启用双审。
 
-# 共享核心区：基线模型、协议、溯源、署名与自动化（须 PM + 治理顾问/需求方双审）
-/models/                  @REPLACE_WITH_PM_HANDLE @REPLACE_WITH_GOVERNANCE_HANDLE
-/LICENSE                  @REPLACE_WITH_PM_HANDLE @REPLACE_WITH_GOVERNANCE_HANDLE
-/NOTICE.md                @REPLACE_WITH_PM_HANDLE @REPLACE_WITH_GOVERNANCE_HANDLE
-/CONTRIBUTORS.md          @REPLACE_WITH_PM_HANDLE @REPLACE_WITH_GOVERNANCE_HANDLE
-/VERSIONS.md              @REPLACE_WITH_PM_HANDLE @REPLACE_WITH_GOVERNANCE_HANDLE
-/CONTRIBUTING.md          @REPLACE_WITH_PM_HANDLE @REPLACE_WITH_GOVERNANCE_HANDLE
-/.github/                 @REPLACE_WITH_PM_HANDLE @REPLACE_WITH_GOVERNANCE_HANDLE
-/scripts/                 @REPLACE_WITH_PM_HANDLE @REPLACE_WITH_GOVERNANCE_HANDLE
+# 共享核心区：基线模型、协议、溯源、署名与自动化
+/models/                  @mattheliu
+/LICENSE                  @mattheliu
+/NOTICE.md                @mattheliu
+/CONTRIBUTORS.md          @mattheliu
+/VERSIONS.md              @mattheliu
+/CONTRIBUTING.md          @mattheliu
+/.github/                 @mattheliu
+/scripts/                 @mattheliu
 
-# 默认未登记目录由社区 PM 审批
-*                         @REPLACE_WITH_PM_HANDLE
+# 默认未登记目录由社区维护者审批
+*                         @mattheliu
 
 # 各团队方案目录（待各团队提交 PR 时追加登记）：
 # /solutions/2026-05-njmu-v4/                 @njmu-lead

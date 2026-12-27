@@ -2,6 +2,8 @@
 
 欢迎参与 **OpenHandAid（KhUB 罕见病开源社区）** 共建。为了让多个团队和个人能够安心、体面、长期地协作，请遵循以下规范。
 
+> 📘 **动手前强烈建议先读 2 分钟**：[`docs/ip-and-attribution-guide.md`](docs/ip-and-attribution-guide.md)（《版本继承、开源许可与署名避坑指南》——讲清何时只需署名、何时必须书面授权、不能“洗协议”及冲突处理 4 步）。
+
 ---
 
 ## 一、核心原则
@@ -39,7 +41,7 @@ demo: https://...         # 可选：在线演示链接
 ---
 ```
 
-同时请在正文附上 **四项贡献声明**：① 起始文件与版本基线；② 实际作者与贡献范围；③ 独立改动与打印/测试记录（失败记录同样宝贵）；④ 全体贡献者授权公开与隐私确认。
+同时请在正文附上 **3 行「继承声明」** 与 **四项贡献声明**（起始文件与版本基线、实际作者与贡献范围、独立改动与打印/测试记录、全体贡献者授权公开与隐私确认）；详见 [`solutions/_template/README.md`](solutions/_template/README.md) 与 [`docs/ip-and-attribution-guide.md`](docs/ip-and-attribution-guide.md)。
 
 ---
 

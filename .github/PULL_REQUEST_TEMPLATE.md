@@ -13,6 +13,8 @@
 
 ## 四项贡献声明与授权自查（必填）
 
+> 不确定是否需要额外授权或怎么继承前代内容？先看 [`docs/ip-and-attribution-guide.md`](docs/ip-and-attribution-guide.md)。
+
 1. **起始文件与版本基线**：
    <!-- 例：基于 models/stl/finger.stl @ v3.0 / 从零原创 -->
 2. **实际作者与贡献范围**：
